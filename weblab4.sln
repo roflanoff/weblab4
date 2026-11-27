@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASPNetCoreWebAPI", "ASPNetCoreWebAPI\ASPNetCoreWebAPI.csproj", "{4DB91602-0E8E-4E05-F801-46BD1521B655}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ASPNetCoreWebAPI.Tests", "ASPNetCoreWebAPI.Tests\ASPNetCoreWebAPI.Tests.csproj", "{C609BF68-5379-21B7-35C2-B3AD440B030B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DB91602-0E8E-4E05-F801-46BD1521B655}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DB91602-0E8E-4E05-F801-46BD1521B655}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DB91602-0E8E-4E05-F801-46BD1521B655}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DB91602-0E8E-4E05-F801-46BD1521B655}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C609BF68-5379-21B7-35C2-B3AD440B030B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C609BF68-5379-21B7-35C2-B3AD440B030B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C609BF68-5379-21B7-35C2-B3AD440B030B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C609BF68-5379-21B7-35C2-B3AD440B030B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E1AFBEE-C712-48C1-8C57-558D4A66B5D7}
+	EndGlobalSection
+EndGlobal

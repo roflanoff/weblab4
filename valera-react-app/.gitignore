@@ -1,0 +1,62 @@
+# ===== Node / Vite =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== .NET =====
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+project.lock.json
+*.nupkg
+*.snupkg
+# пакеты, устанавливаемые dotnet restore — не коммитим
+packages/
+# EF Core локальная БД
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ===== Секреты и конфиги =====
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+appsettings.Local.json
+# шаблон конфига — оставляем в репо, чтобы было понятно, какие ключи нужны
+!appsettings.Example.json
+secrets.json
+*.pfx
+
+# ===== Мусор / бэкапы =====
+*.rar
+*.zip
+*.7z
+*.tar.gz
+*.deb
+
+# ===== IDE =====
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== Тесты / покрытие =====
+coverage/
+TestResults/
+*.trx
+*.coverage
